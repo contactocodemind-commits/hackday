@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hack Day 2026 | Ciberseguridad, Tecnología e Innovación</title>
+<meta name="description" content="Hack Day 2026 — El evento universitario de tecnología y ciberseguridad más esperado. Conferencias, expertos, networking y actividades académicas.">
+<meta name="keywords" content="hackday, ciberseguridad, tecnología, innovación, evento universitario, inteligencia artificial, conferencias">
+<meta property="og:title" content="Hack Day 2026 | Tecnología & Ciberseguridad">
+<meta property="og:description" content="El evento universitario de tecnología y ciberseguridad más esperado del año.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Rajdhani:wght@300;400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+
+<canvas id="bg-canvas"></canvas>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a class="nav-logo" href="#"><span>HACK</span> DAY</a>
+  <ul class="nav-links" id="nav-links">
+    <li><a href="#about">Evento</a></li>
+    <li><a href="#topics">Temáticas</a></li>
+    <li><a href="#speakers">Conferencistas</a></li>
+    <li><a href="#agenda">Agenda</a></li>
+    <li><a href="#sponsors">Patrocinadores</a></li>
+    <li><a href="#location">Ubicación</a></li>
+    <li><a href="#register" class="nav-cta">Regístrate</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Menú">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- NAV MOBILE OVERLAY -->
+<div id="nav-overlay"></div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-content">
+    <div class="hero-badge">Primera Edición Oficial &nbsp;·&nbsp; 2026</div>
+    <h1 class="hero-title"><span class="accent">HACK</span> DAY</h1>
+    <span class="hero-year">2026</span>
+    <p class="hero-sub">El evento universitario de <strong>tecnología y ciberseguridad</strong> más esperado. Conferencias, expertos, networking y crecimiento profesional.</p>
+    <div class="hero-btns">
+      <a href="#register" class="btn-primary">Registrarse ahora</a>
+      <a href="#agenda" class="btn-secondary">Ver programa</a>
+    </div>
+  </div>
+</section>
+
+<!-- COUNTDOWN -->
+<div id="countdown">
+  <div class="countdown-inner">
+    <span class="countdown-label">Faltan para el evento</span>
+    <div class="countdown-units">
+      <div class="unit">
+        <span class="unit-num" id="days">000</span>
+        <span class="unit-label">Días</span>
+      </div>
+      <span class="unit-sep">:</span>
+      <div class="unit">
+        <span class="unit-num" id="hours">00</span>
+        <span class="unit-label">Horas</span>
+      </div>
+      <span class="unit-sep">:</span>
+      <div class="unit">
+        <span class="unit-num" id="mins">00</span>
+        <span class="unit-label">Min</span>
+      </div>
+      <span class="unit-sep">:</span>
+      <div class="unit">
+        <span class="unit-num" id="secs">00</span>
+        <span class="unit-label">Seg</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-grid">
+    <div class="reveal">
+      <p class="section-tag">Sobre el evento</p>
+      <h2 class="section-title">Conectando <span class="accent">estudiantes</span> con el futuro tecnológico</h2>
+      <div class="divider"></div>
+      <p class="section-sub">Hack Day 2026 es la primera edición oficial de un evento académico diseñado para conectar estudiantes universitarios con los principales expertos, empresas y tendencias del ecosistema tecnológico y de ciberseguridad.</p>
+      <br>
+      <p class="section-sub">A través de conferencias magistrales, paneles de expertos y actividades de networking, esta plataforma busca crear puentes entre el mundo académico y la industria, impulsando el desarrollo profesional de la próxima generación de líderes tecnológicos. <strong style="color:var(--white)">La primera edición de muchas más.</strong></p>
+      <div class="about-stats">
+        <div class="stat-card">
+          <div class="stat-num">10+</div>
+          <div class="stat-desc">Conferencistas expertos</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">500+</div>
+          <div class="stat-desc">Asistentes esperados</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">8h</div>
+          <div class="stat-desc">De contenido de valor</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">1ª</div>
+          <div class="stat-desc">Edición oficial histórica</div>
+        </div>
+      </div>
+    </div>
+    <div class="about-visual reveal">
+      <div class="hex-grid" id="hexGrid">
+        <div class="hex active">🔐</div>
+        <div class="hex">🤖</div>
+        <div class="hex active">💡</div>
+        <div class="hex">🌐</div>
+        <div class="hex">📡</div>
+        <div class="hex active">🔬</div>
+        <div class="hex">⚡</div>
+        <div class="hex active">🛡️</div>
+        <div class="hex active">🚀</div>
+        <div class="hex">💻</div>
+        <div class="hex active">🔎</div>
+        <div class="hex">📊</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TOPICS -->
+<section id="topics">
+  <div class="centered">
+    <p class="section-tag">Temáticas</p>
+    <h2 class="section-title">Áreas de <span class="accent">conocimiento</span></h2>
+    <div class="divider"></div>
+    <p class="section-sub">Cinco ejes temáticos que definen el panorama tecnológico actual y el futuro de tu carrera profesional.</p>
+  </div>
+  <div class="topics-grid reveal">
+    <div class="topic-card">
+      <span class="topic-icon">🔐</span>
+      <div class="topic-name">Ciberseguridad</div>
+      <div class="topic-desc">Defensa digital, amenazas emergentes, ethical hacking y protección de infraestructuras críticas.</div>
+    </div>
+    <div class="topic-card">
+      <span class="topic-icon">🤖</span>
+      <div class="topic-name">Inteligencia Artificial</div>
+      <div class="topic-desc">Machine learning, modelos generativos, ética en IA y aplicaciones en la industria real.</div>
+    </div>
+    <div class="topic-card">
+      <span class="topic-icon">💡</span>
+      <div class="topic-name">Innovación Tecnológica</div>
+      <div class="topic-desc">Startups, ecosistemas de innovación, metodologías ágiles y transformación digital.</div>
+    </div>
+    <div class="topic-card">
+      <span class="topic-icon">🚀</span>
+      <div class="topic-name">Desarrollo Profesional</div>
+      <div class="topic-desc">Habilidades del futuro, empleabilidad en TI, networking efectivo y trayectorias de carrera.</div>
+    </div>
+    <div class="topic-card">
+      <span class="topic-icon">🌐</span>
+      <div class="topic-name">Tendencias Digitales</div>
+      <div class="topic-desc">Web3, computación en la nube, IoT, ciberseguridad en infraestructuras y el metaverso corporativo.</div>
+    </div>
+  </div>
+</section>
+
+<!-- SPEAKERS -->
+<section id="speakers">
+  <div class="centered">
+    <p class="section-tag">Conferencistas</p>
+    <h2 class="section-title">Expertos <span class="accent">invitados</span></h2>
+    <div class="divider"></div>
+    <p class="section-sub">Líderes de la industria tecnológica que compartirán su experiencia y visión con nuestra comunidad.</p>
+  </div>
+  <div class="speakers-grid reveal">
+    <div class="speaker-card">
+      <div class="speaker-img">👤
+        <div class="speaker-img-overlay"></div>
+      </div>
+      <div class="speaker-info">
+        <div class="speaker-name">Dr. Nombre Apellido</div>
+        <div class="speaker-role">Chief Security Officer</div>
+        <div class="speaker-company">Empresa / Institución</div>
+        <span class="speaker-tag">Ciberseguridad</span>
+      </div>
+    </div>
+    <div class="speaker-card">
+      <div class="speaker-img">👤
+        <div class="speaker-img-overlay"></div>
+      </div>
+      <div class="speaker-info">
+        <div class="speaker-name">Ing. Nombre Apellido</div>
+        <div class="speaker-role">AI Research Lead</div>
+        <div class="speaker-company">Empresa / Institución</div>
+        <span class="speaker-tag">Inteligencia Artificial</span>
+      </div>
+    </div>
+    <div class="speaker-card">
+      <div class="speaker-img">👤
+        <div class="speaker-img-overlay"></div>
+      </div>
+      <div class="speaker-info">
+        <div class="speaker-name">Lic. Nombre Apellido</div>
+        <div class="speaker-role">CTO & Co-Founder</div>
+        <div class="speaker-company">Empresa / Institución</div>
+        <span class="speaker-tag">Innovación</span>
+      </div>
+    </div>
+    <div class="speaker-card">
+      <div class="speaker-img">👤
+        <div class="speaker-img-overlay"></div>
+      </div>
+      <div class="speaker-info">
+        <div class="speaker-name">Mtra. Nombre Apellido</div>
+        <div class="speaker-role">Directora de Transformación Digital</div>
+        <div class="speaker-company">Empresa / Institución</div>
+        <span class="speaker-tag">Tendencias Digitales</span>
+      </div>
+    </div>
+  </div>
+  <p class="speakers-note reveal">Próximamente más conferencistas. <span>Pronto anuncios.</span></p>
+</section>
+
+<!-- AGENDA -->
+<section id="agenda">
+  <div class="centered">
+    <p class="section-tag">Agenda</p>
+    <h2 class="section-title">Programa del <span class="accent">evento</span></h2>
+    <div class="divider"></div>
+    <p class="section-sub">Una jornada intensa de aprendizaje, conexiones y crecimiento profesional.</p>
+  </div>
+  <div class="agenda-wrap reveal">
+    <div class="agenda-day">// Día del evento — 2026</div>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-time">08:00 — 09:00</div>
+        <div class="tl-title">Registro y bienvenida</div>
+        <div class="tl-speaker">Acreditación de asistentes, café de networking</div>
+        <span class="tl-type open">Apertura</span>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-time">09:00 — 09:30</div>
+        <div class="tl-title">Ceremonia inaugural</div>
+        <div class="tl-speaker">Autoridades universitarias y organización</div>
+        <span class="tl-type open">Inaugural</span>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-time">09:30 — 10:30</div>
+        <div class="tl-title">Conferencia magistral — Ciberseguridad en 2026</div>
+        <div class="tl-speaker">Conferencista invitado — CSO</div>
+        <span class="tl-type conf">Conferencia</span>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-time">10:30 — 11:30</div>
+        <div class="tl-title">El impacto de la IA en la seguridad digital</div>
+        <div class="tl-speaker">Conferencista invitado — AI Lead</div>
+        <span class="tl-type conf">Conferencia</span>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-time">11:30 — 12:00</div>
+        <div class="tl-title">Receso</div>
+        <div class="tl-speaker">Networking entre asistentes</div>
+        <span class="tl-type break">Descanso</span>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-time">12:00 — 13:00</div>
+        <div class="tl-title">Innovación y emprendimiento tecnológico</div>
+        <div class="tl-speaker">Conferencista invitado — CTO</div>
+        <span class="tl-type conf">Conferencia</span>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-time">13:00 — 14:00</div>
+        <div class="tl-title">Almuerzo y networking</div>
+        <div class="tl-speaker">Espacio para conectar con empresas y expertos</div>
+        <span class="tl-type net">Networking</span>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-time">14:00 — 15:00</div>
+        <div class="tl-title">Tendencias digitales y el futuro del trabajo en TI</div>
+        <div class="tl-speaker">Conferencista invitada — Directora Digital</div>
+        <span class="tl-type conf">Conferencia</span>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-time">15:00 — 16:00</div>
+        <div class="tl-title">Panel: Carreras en tecnología y ciberseguridad</div>
+        <div class="tl-speaker">Todos los conferencistas invitados</div>
+        <span class="tl-type conf">Panel</span>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-time">16:00 — 17:00</div>
+        <div class="tl-title">Feria de empresas y networking final</div>
+        <div class="tl-speaker">Empresas patrocinadoras y comunidad</div>
+        <span class="tl-type net">Networking</span>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-time">17:00</div>
+        <div class="tl-title">Clausura y entrega de reconocimientos</div>
+        <div class="tl-speaker">Cierre oficial de Hack Day 2026 — Primera Edición</div>
+        <span class="tl-type open">Clausura</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SPONSORS -->
+<section id="sponsors">
+  <div class="centered">
+    <p class="section-tag">Patrocinadores</p>
+    <h2 class="section-title">Empresas que <span class="accent">impulsan</span> el evento</h2>
+    <div class="divider"></div>
+    <p class="section-sub">Organizaciones líderes que hacen posible esta primera edición y conectan a los asistentes con el ecosistema empresarial tecnológico.</p>
+  </div>
+  <div class="sponsor-tiers reveal">
+    <p class="tier-label gold">// Patrocinador Platino</p>
+    <div class="sponsor-row">
+      <div class="sponsor-slot lg">+ Tu empresa aquí</div>
+      <div class="sponsor-slot lg">+ Tu empresa aquí</div>
+    </div>
+    <p class="tier-label silver">// Patrocinador Oro</p>
+    <div class="sponsor-row">
+      <div class="sponsor-slot md">+ Logo empresa</div>
+      <div class="sponsor-slot md">+ Logo empresa</div>
+      <div class="sponsor-slot md">+ Logo empresa</div>
+    </div>
+    <p class="tier-label bronze">// Patrocinador Plata</p>
+    <div class="sponsor-row">
+      <div class="sponsor-slot sm">+ Logo</div>
+      <div class="sponsor-slot sm">+ Logo</div>
+      <div class="sponsor-slot sm">+ Logo</div>
+      <div class="sponsor-slot sm">+ Logo</div>
+    </div>
+    <div class="sponsor-cta">
+      <p>¿Tu empresa quiere conectar con los mejores talentos tecnológicos del país?</p>
+      <a href="https://wa.me/3334851987" class="btn-secondary">Convertirse en patrocinador</a>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATION -->
+<section id="location">
+  <div class="centered">
+    <p class="section-tag">Ubicación</p>
+    <h2 class="section-title">¿Dónde nos <span class="accent">encontramos</span>?</h2>
+    <div class="divider"></div>
+  </div>
+  <div class="location-grid reveal">
+    <div class="location-info">
+      <div class="location-detail">
+        <span class="location-icon">🏛️</span>
+        <div class="location-text">
+          <strong>Universidad Anfitriona</strong>
+          <span>Instituto Tecnológico de Jiquilpan</span>
+        </div>
+      </div>
+      <div class="location-detail">
+        <span class="location-icon">📍</span>
+        <div class="location-text">
+          <strong>Dirección</strong>
+          <span>Carretera Nacional S/N, KM 202, Azucena 658, Centro, Jacarandas Fovissste, 59514 Jiquilpan de Juárez, Mich.</span>
+        </div>
+      </div>
+      <div class="location-detail">
+        <span class="location-icon">📅</span>
+        <div class="location-text">
+          <strong>Fecha del evento</strong>
+          <span>29/05/2026</span>
+        </div>
+      </div>
+      <div class="location-detail">
+        <span class="location-icon">🕗</span>
+        <div class="location-text">
+          <strong>Horario</strong>
+          <span>08:00 — 14:00 hrs (Acceso desde las 07:30)</span>
+        </div>
+      </div>
+      <div class="location-detail">
+        <span class="location-icon">🎫</span>
+        <div class="location-text">
+          <strong>Acceso</strong>
+          <span>Gratuito para estudiantes</span>
+        </div>
+      </div>
+    </div>
+    <div class="map-container">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3749.601628189121!2d-102.70886992493617!3d19.983248981417205!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x842efbf1777bdb07%3A0x9356e0848bd74d29!2sInstituto%20Tecnol%C3%B3gico%20de%20Jiquilpan!5e0!3m2!1ses-419!2smx!4v1776562966296!5m2!1ses-419!2smx" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Ubicación del evento"></iframe>
+      <div class="map-overlay"></div>
+    </div>
+  </div>
+</section>
+
+<!-- REGISTER -->
+<section id="register">
+  <div class="centered">
+    <p class="section-tag">Registro</p>
+    <h2 class="section-title">Asegura tu <span class="accent">lugar</span></h2>
+    <div class="divider"></div>
+    <p class="section-sub">Cupos limitados. Regístrate ahora y forma parte de la primera edición oficial de Hack Day.</p>
+  </div>
+  <div class="register-form-wrap reveal">
+    <form id="regForm">
+      <div class="form-row">
+        <label for="nombre">Nombre completo</label>
+        <input type="text" id="nombre" placeholder="Tu nombre completo" required>
+      </div>
+      <div class="form-row">
+        <label for="correo">Correo electrónico</label>
+        <input type="email" id="correo" placeholder="tu@correo.com" required>
+      </div>
+      <div class="form-row">
+        <label for="carrera">Carrera / Perfil profesional</label>
+        <input type="text" id="carrera" placeholder="Ej: Ing. en Sistemas, Ciberseguridad...">
+      </div>
+      <div class="form-row">
+        <label for="universidad">Universidad / Institución</label>
+        <input type="text" id="universidad" placeholder="Nombre de tu universidad o empresa" required>
+      </div>
+      <div class="form-row">
+        <label for="perfil">Perfil</label>
+        <select id="perfil">
+          <option value="">Selecciona tu perfil</option>
+          <option value="estudiante">Estudiante universitario</option>
+          <option value="profesionista">Profesionista en TI</option>
+          <option value="empresa">Representante de empresa</option>
+          <option value="docente">Docente / Investigador</option>
+          <option value="otro">Otro interesado en tecnología</option>
+        </select>
+      </div>
+      <button type="submit" class="form-submit" id="formSubmitBtn">Registrarme al evento →</button>
+      <div class="form-error" id="formError">⚠ Error al enviar. Intenta de nuevo o escríbenos por WhatsApp.</div>
+      <p class="form-note">Al registrarte aceptas nuestros <a href="terms.html">términos y condiciones</a>. Tu información está protegida.</p>
+    </form>
+    <div class="form-success" id="formSuccess">
+      <div class="success-icon">⚡</div>
+      <h3>¡Registro exitoso!</h3>
+      <p>Te hemos enviado una confirmación a tu correo. Nos vemos en Hack Day 2026.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="footer-logo"><span>HACK</span> DAY 2026</div>
+      <p class="footer-tagline">El evento universitario de tecnología y ciberseguridad de México. Primera edición de una iniciativa que busca crecer cada año e impactar a miles de estudiantes y profesionistas.</p>
+      <div class="footer-socials">
+        <a href="#" class="social-btn" aria-label="TikTok">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.16 8.16 0 004.77 1.52V6.73a4.85 4.85 0 01-1-.04z"/></svg>
+        </a>
+        <a href="#" class="social-btn" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162S8.597 18.163 12 18.163s6.162-2.759 6.162-6.162S15.403 5.838 12 5.838zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+        </a>
+        <a href="#" class="social-btn" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        </a>
+        <a href="#" class="social-btn" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Navegación</h4>
+      <ul>
+        <li><a href="#about">Sobre el evento</a></li>
+        <li><a href="#topics">Temáticas</a></li>
+        <li><a href="#speakers">Conferencistas</a></li>
+        <li><a href="#agenda">Agenda</a></li>
+        <li><a href="#sponsors">Patrocinadores</a></li>
+        <li><a href="#location">Ubicación</a></li>
+        <li><a href="#register">Registro</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contacto</h4>
+      <ul>
+        <li><a href="mailto:hackdaymx@gmail.com">hackdaymx@gmail.com</a></li>
+        <li><a href="https://wa.me/3334851987">WhatsApp oficial</a></li>
+        <li><a href="https://wa.me/3334851987">Prensa y medios</a></li>
+        <li><a href="https://wa.me/3334851987">Ser patrocinador</a></li>
+        <li><a href="https://wa.me/3334851987">Ser conferencista</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-copy">© 2026 Hack Day — Primera Edición Oficial. Todos los derechos reservados.</p>
+    <p class="footer-edition">// HACKDAY.ONLINE — V1.0.0</p>
+  </div>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/3334851987" class="wa-btn" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
+  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+</a>
+
+<script src="app.js"></script>
+</body>
+</html>
